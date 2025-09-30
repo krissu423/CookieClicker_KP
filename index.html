@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Super Cookie Clicker — v3</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="card">
+  <header>
+    <h1>🍪 Super Cookie Clicker</h1>
+    <small>Click the cookie, buy upgrades, unlock prestige & more!</small>
+  </header>
+
+  <main class="main">
+    <aside class="left-feed">
+      <h2>Unlock Feed</h2>
+      <div id="unlockFeed" class="unlock-feed"></div>
+    </aside>
+
+    <section class="left">
+      <div class="clicker" id="clicker">
+        <img id="mainImage" alt="Cookie">
+        <div id="floating-container"></div>
+        <div id="particles-container"></div>
+      </div>
+
+      <div class="counter" id="counter">0</div>
+      <div class="persec" id="perSec">0 per second</div>
+
+      <div class="xp-wrap">
+        <div class="xp-bar"><div id="xpFill" class="xp-fill"></div></div>
+        <div class="level-badge">Level <span id="level">1</span> • Stars: <span id="stars">0</span></div>
+      </div>
+
+      <div class="buttons">
+        <label class="file" id="uploadLabel">Upload Image<input id="upload" type="file" accept="image/*"></label>
+        <button id="resetBtn">Reset Game</button>
+        <button id="skinBtn">Skins & Particles</button>
+        <button id="starShopBtn">Star Shop</button>
+      </div>
+    </section>
+
+    <section class="right">
+      <div class="panel">
+        <div class="row">
+          <div>
+            <div class="muted">Save Status</div>
+            <div id="totalMuted">Saved: yes</div>
+          </div>
+          <button id="saveBtn">Save</button>
+        </div>
+      </div>
+
+      <div class="panel upgrades">
+        <h2>Upgrades</h2>
+        <div id="shop"></div>
+      </div>
+
+      <div class="panel prestige">
+        <h2>Prestige</h2>
+        <button id="prestigeBtn">Ascend (20,000 pts)</button>
+        <div class="muted">Prestige level: <span id="prestigeLevel">0</span></div>
+      </div>
+
+      <div class="panel achievements">
+        <h2>Achievements</h2>
+        <ul id="achievementsList"></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <small>Made with ❤️ — Super Cookie Clicker</small>
+  </footer>
+</div>
+
+<div id="golden-container"></div>
+<div id="toast-container"></div>
+
+<!-- Modals -->
+<div id="skinMenu" class="menu-modal">
+  <button class="close-btn" id="skinClose">×</button>
+  <div id="skinContent"></div>
+</div>
+
+<div id="starShopMenu" class="menu-modal">
+  <button class="close-btn" id="starShopClose">×</button>
+  <div id="starShopContent"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
